@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:minWidth="25px"
+	android:minHeight="25px">
+	<LinearLayout
+		android:orientation="vertical"
+		android:minWidth="25px"
+		android:minHeight="25px"
+		android:layout_width="383.5dp"
+		android:layout_height="610.0dp"
+		android:id="@+id/linearLayout1">
+		<LinearLayout
+			android:orientation="horizontal"
+		android:minWidth="25px"
+		android:minHeight="25px"
+		android:layout_width="268.5dp"
+		android:layout_height="43.5dp"
+		android:id="@+id/linearLayout2"
+		android:layout_marginLeft="57.0dp"
+		android:background="#ff009688"
+		android:layout_marginTop="30.5dp">
+			<Button
+			android:text="Patient"
+			android:layout_width="133.0dp"
+			android:layout_height="41.0dp"
+			android:id="@+id/patient"
+			android:background="#ff009688"
+			android:textColor="#fffafafa"
+			android:layout_marginTop="1.5dp"
+			android:layout_marginLeft="1.5dp"  />
+			<Button
+				android:text="Doctor"
+				android:layout_width="132.5dp"
+				android:layout_height="41.0dp"
+				android:id="@+id/doctor"
+				android:background="#fffafafa"
+				android:textColor="#ff4fc3f7"
+				android:layout_marginTop="1.5dp" 
+				 />
+		</LinearLayout>
+		<ImageView
+			android:src="@drawable/logo"
+			android:layout_width="222.5dp"
+			android:layout_height="172.0dp"
+			android:id="@+id/imageView1"
+			android:layout_marginLeft="82.5dp"
+			android:layout_marginTop="10.0dp" />
+		<LinearLayout
+			android:orientation="vertical"
+			android:minWidth="25px"
+			android:minHeight="25px"
+			android:layout_width="352.0dp"
+			android:layout_height="291.0dp"
+			android:id="@+id/linearLayout3"
+			android:background="@drawable/loginbackground"
+			android:layout_marginLeft="17.5dp"
+			android:layout_marginTop="37.0dp">
+			<android.support.design.widget.TextInputEditText
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:id="@+id/textInputEditText1"
+				android:background="@drawable/textbackgriund"
+				android:drawableLeft="@drawable/user"
+				android:singleLine="true"
+				android:layout_marginBottom="29.0dp"
+				android:layout_marginTop="25.0dp" />
+			<EditText
+				android:inputType="textPassword"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:drawableLeft="@drawable/lock"
+				android:singleLine="true"
+				android:id="@+id/editText1"
+				android:background="@drawable/textbackgriund"
+			/>
+			<Button
+				android:text="Login"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:id="@+id/login"
+				android:background="@drawable/buttonbackground"
+				android:textColor="#fffafafa"
+				android:layout_marginTop="28.0dp" />
+			<Button
+				android:text="Forgot the password?"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:id="@+id/forgot"
+				android:background="#dfd5e8" />
+		</LinearLayout>
+	</LinearLayout>
+</RelativeLayout>
